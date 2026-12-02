@@ -1,0 +1,20 @@
+Filename,time offset,conditions
+zil-4-20261113-0600.mp4,00:00-30:00,no changes in clip
+zil-4-20261114-0745.mp4,various,periodic camera shake/vibration
+zil-4-20261111-0930.mp4,00:00-04:00,light fog clearing
+zil-4-20261118-0950.mp4,00:00-09:00,"less fog, light snow/frozen rain"
+zil-4-20261118-0950.mp4,09:00-30:00,"more fog, light snow/frozen rain"
+zil-4-20261114-1215.mp4,00:00-05:50,patches of sun and shadow
+zil-4-20261114-1215.mp4,05:50-06:30,90 seconds of nearly full sunlight
+zil-4-20261114-1215.mp4,06:30-30:00,patches of sun and shadow
+zil-4-20261110-1306.mp4,00:00-10:00,clear overcast constant light
+zil-4-20261110-1306.mp4,10:00-30:00,darker cloud passes overhead
+zil-4-20261110-1600.mp4,00:00-30:00,fairly constant late afternoon
+zil-4-20261110-1645.mp4,00:00-15:30,"darkening sky, increasing illumination"
+zil-4-20261110-1645.mp4,15:30-25:30,building lights coming on
+zil-4-20261110-1645.mp4,25:30-30:30,full nighttime illumination reached
+zil-4-20261110-1930.mp4,00:00-30:00,"clear, steady nighttime illumination"
+zil-4-20261118-2130.mp4,00:00:17:00,strong snow with lens artifacts
+zil-4-20261118-2130.mp4,17:00-23:15,steady strong snow with no artifacts
+zil-4-20261118-2130.mp4,23:15-30:00,"snow stopped, increasing lens artifacts"
+zil-4-20261110-2320.mp4,00:00-30:00,"clear, night, perfect conditions"

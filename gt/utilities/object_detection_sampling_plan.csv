@@ -1,0 +1,12 @@
+filename,condition,target_frames,adverse_weather,start_offset,end_offset,inclusion_reason
+zil-4-20261114-1215.mp4,Daylight: sun and shadow,30,FALSE,0:00,30:00:00,Patches of sunlight and shadow; includes 40 seconds of nearly full sunlight at 05:50–06:30.
+zil-4-20261110-1306.mp4,Daylight: overcast,30,FALSE,0:00,30:00:00,"Clear visibility; constant light first 10 minutes, darker cloud thereafter."
+zil-4-20261110-1600.mp4,Daylight: late afternoon,20,FALSE,0:00,30:00:00,Fairly constant late afternoon; overcast and clear visibility.
+zil-4-20261113-0600.mp4,Pre-dawn,10,FALSE,0:00,30:00:00,"Overcast, clear visibility, moderate building illumination; no changes noted."
+zil-4-20261110-1645.mp4,Twilight,10,FALSE,0:00,25:30:00,Darkening sky and increasing illumination; building lights coming on.
+zil-4-20261110-1930.mp4,Night: bright illumination,20,FALSE,0:00,30:00:00,Clear visibility and steady bright nighttime illumination.
+zil-4-20261110-2320.mp4,Night: moderate illumination,20,FALSE,0:00,30:00:00,Clear nighttime conditions with moderate building illumination.
+zil-4-20261111-0930.mp4,Light fog,10,TRUE,0:00,4:00,Initial light fog clearing.
+zil-4-20261118-0950.mp4,Less severe fog,10,TRUE,0:00,9:00,Less fog with light snow/frozen rain.
+zil-4-20261118-0950.mp4,More severe fog,10,TRUE,9:00,30:00:00,More fog with light snow/frozen rain.
+zil-4-20261118-2130.mp4,Nighttime snowfall,30,TRUE,0:00,23:15,Strong snowfall with intermittent lens artifacts; 17:00–23:15 noted as artifact-free.
